@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Arcadia Space | كافيه ومساحة عمل مشتركة</title>
+    <meta name="description" content="Arcadia Space - مساحتك المثالية للعمل والمذاكرة والقهوة في دمياط الجديدة. مفتوح 24 ساعة.">
+    <meta name="keywords" content="مساحة عمل, كافيه, دمياط الجديدة, coworking space, قهوة, مذاكرة, 24 ساعة, Arcadia">
+    <meta name="theme-color" content="#0F172A">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;400;600;700;900&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css"> 
+</head>
+
+<body>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div class="marquee-bar">
+        <div class="marquee-content">
+            <div class="marquee-item"><i class="fas fa-clock"></i> مفتوح 24 ساعة يومياً</div>
+            <div class="marquee-item"><i class="fas fa-wifi"></i> إنترنت فائق السرعة مجاناً</div>
+            <div class="marquee-item"><i class="fas fa-mug-hot"></i> خصم 20% للطلاب في الفترة الصباحية</div>
+            <div class="marquee-item"><i class="fas fa-map-marker-alt"></i> الفرغ الثاني-دمياط الجديدة-البيك الدماشقي</div>
+            <div class="marquee-item"><i class="fas fa-clock"></i> مفتوح 24 ساعة يومياً</div>
+            <div class="marquee-item"><i class="fas fa-mug-hot"></i> خصم للطلاب </div>
+            <div class="marquee-item"><i class="fas fa-map-marker-alt"></i> الفرع الاول-دمياط الجديد-بنك الاسكندرية</div>
+        </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <i class="fas fa-times close-menu hover-target" id="close-menu"></i>
+        <a href="#hero" class="mobile-link">الرئيسية</a>
+        <a href="#about" class="mobile-link">المساحة</a>
+        <a href="#menu" class="mobile-link">المنيو</a>
+        <a href="#offers" class="mobile-link">العروض</a>
+        <a href="#contact" class="mobile-link">الموقع</a>
+    </div>
+
+    <header class="header">
+        <div class="container flex-between" style="height: 100%;">
+            <a href="#" class="logo hover-target">ARCADIA<span>.</span></a>
+
+            <nav class="nav-links">
+                <a href="#hero" class="nav-link hover-target">الرئيسية</a>
+                <a href="#about" class="nav-link hover-target">عن المكان</a>
+                <a href="#services" class="nav-link hover-target">الخدمات</a>
+                <a href="#offers" class="nav-link hover-target">العروض</a>
+            </nav>
+
+            <div class="flex-center" style="gap: 20px;">
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    <span>مفتوح الآن</span>
+                </div>
+                <a href="tel:+201147764178" class="btn btn-outline hover-target desktop-only">
+                    <i class="fas fa-phone" style="margin-left: 10px;"></i> اتصل بنا
+                </a>
+                <div class="mobile-toggle hover-target" id="open-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="container hero-wrapper">
+            <div class="hero-content" data-aos="fade-left">
+                <span style="color: var(--c-accent); letter-spacing: 2px; font-weight: 700;">COFFEE & COWORKING</span>
+                <h1>مساحتك للإبداع <br> <span style="color: var(--c-accent);">والقهوة المختصة.</span></h1>
+                <p>في أركاديا، نوفر لك الجو المثالي للتركيز والإنتاجية، أو الاسترخاء مع كوب من القهوة المميزة. مفتوحون 24 ساعة في قلب دمياط الجديدة.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary hover-target">احجز طاولتك</a>
+                    <a href="#menu" class="btn btn-outline hover-target">شاهد المنيو</a>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="zoom-in" data-aos-delay="200">
+                <img src="img2.jpg" alt="Arcadia Workspace" class="hero-img-main">
+
+                <div class="float-badge">
+                    <i class="fas fa-wifi"></i>
+                    <div>
+                        <strong>Wifi فائق السرعة</strong>
+                        <p style="font-size: 0.8rem; margin:0;">مثالي للعمل والدراسة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 60px;">
+                <h2>أكثر من مجرد كافيه</h2>
+                <p style="margin: 0 auto;">بيئة مصممة خصيصاً لتلبي احتياجات الطلاب، الفريلانسرز، ومحبي الهدوء.</p>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="card hover-target" data-aos="fade-up">
+                    <div class="feature-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>مساحة عمل مشتركة</h3>
+                    <p>طاولات مريحة، مقابس كهرباء في كل مكان، وإضاءة مناسبة للعمل لساعات طويلة.</p>
+                </div>
+                <div class="card hover-target" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon"><i class="fas fa-coffee"></i></div>
+                    <h3>قهوة مختصة</h3>
+                    <p>نستخدم أجود أنواع البن لنقدم لك تجربة تذوق فريدة (V60, Espresso, Cold Brew).</p>
+                </div>
+                <div class="card hover-target" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                    <h3>مفتوح 24/7</h3>
+                    <p>لا وقت للإغلاق. سواء كنت تذاكر للامتحان أو تعمل على مشروع، نحن هنا دائماً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="offers" class="section" style="background: #111827;">
+        <div class="container">
+            <div class="flex-between" style="margin-bottom: 50px; flex-wrap: wrap;">
+                <div>
+                    <span style="color: var(--c-accent);">حصرياً في أركاديا</span>
+                    <h2>عروض الحالية</h2>
+                </div>
+                <a href="#" class="btn btn-outline hover-target">جميع العروض <i class="fas fa-arrow-left"></i></a>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="card offer-card hover-target" data-aos="flip-left">
+                    <span class="discount-tag"></span>
+                    <h3>خصم لطلاب ثانوية عامة</h3>
+                    
+                    <div class="price-box">
+                        <span class="num">
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%;"></button>
+                </div>
+                <div class="card offer-card hover-target" data-aos="flip-left" data-aos-delay="100">
+                    <span class="discount-tag" style="background: var(--c-accent);"> </span>
+                    <h3>خصم للمجال الطبي</h3>
+                    
+                    <div class="price-box">
+                        <span class="num"></span> 
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%;"> </button>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+
+    <section id="menu" class="section">
+        <div class="container">
+            <div class="grid grid-2" style="align-items: center;">
+                <div data-aos="fade-left">
+                    <h2>قائمة متنوعة ترضي ذوقك</h2>
+                    <p style="margin-bottom: 30px;">من المشروبات الساخنة والباردة، إلى المخبوزات الطازجة والوجبات الخفيفة. اكتشف قائمتنا.</p>
+
+                    <div class="menu-grid">
+                        <div class="menu-item hover-target">
+                            <i class="fas fa-mug-hot"></i>
+                            <span>مشروبات ساخنة</span>
+                        </div>
+                        <div class="menu-item hover-target">
+                            <i class="fas fa-ice-cream"></i>
+                            <span>ميلك شيك</span>
+                        </div>
+                        <div class="menu-item hover-target">
+                            <i class="fas fa-hamburger"></i>
+                            <span>ساندوتشات</span>
+                        </div>
+                        <div class="menu-item hover-target">
+                            <i class="fas fa-cookie"></i>
+                            <span>حلويات</span>
+                        </div>
+                    </div>
+
+                    <a href="https://www.facebook.com/ArcadiaSpace1/" target="_blank" class="btn btn-primary hover-target" style="margin-top: 30px;">
+                        <i class="fab fa-facebook" style="margin-left: 10px;"></i> شاهد المنيو على فيسبوك
+                    </a>
+                </div>
+                <div data-aos="fade-right">
+                    <img src="img3.jpg" alt="Coffee and Work" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-card);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="contact-box" data-aos="fade-up">
+                    <h2 style="margin-bottom: 30px;">تواصل معنا</h2>
+                    <div class="contact-row">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>العنوان:</strong>
+                            <p style="font-size: 0.9rem; margin: 0;">دمياط الجديدة، برايت مول، بجوار البيك الدمشقي.</p>
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>الهاتف:</strong>
+                            <p class="num" style="font-size: 1.1rem; margin: 0; color: #fff;">+20 11 47764178</p>
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>ساعات العمل:</strong>
+                            <p style="margin: 0;">مفتوح 24 ساعة / طوال أيام الأسبوع</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 40px;">
+                        <h4>تابعنا على:</h4>
+                        <div class="social-links" style="margin-top: 15px;">
+                            <a href="https://www.facebook.com/ArcadiaSpace1/" target="_blank" class="hover-target"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/arcadia.eg/" target="_blank" class="hover-target"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-wrapper" data-aos="fade-up" data-aos-delay="100">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3404.1886803858492!2d31.680244284851494!3d31.436472181397413!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f9e30029583991%3A0x30609e87659f1c5c!2sArcadia!5e0!3m2!1sar!2seg!4v1763723726708!5m2!1sar!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="grid grid-4">
+                <div>
+                    <h2 style="color: #fff; font-family: var(--font-en);">Arcadia<span style="color: var(--c-accent);">.</span></h2>
+                    <p>وجهتك الأولى للمذاكرة والعمل والقهوة في دمياط الجديدة.</p>
+                </div>
+                <div>
+                    <h4 style="color: #fff; margin-bottom: 20px;">روابط سريعة</h4>
+                    <ul style="line-height: 2; color: var(--c-text-secondary);">
+                        <li><a href="#hero" class="hover-target">الرئيسية</a></li>
+                        <li><a href="#offers" class="hover-target">العروض</a></li>
+                        <li><a href="#contact" class="hover-target">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: #fff; margin-bottom: 20px;">قانوني</h4>
+                    <ul style="line-height: 2; color: var(--c-text-secondary);">
+                        <li><a href="#" class="hover-target">سياسة الخصوصية</a></li>
+                        <li><a href="#" class="hover-target">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px; border-top: 1px solid #222; padding-top: 20px; font-size: 0.9rem; color: #555;">
+                
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>
